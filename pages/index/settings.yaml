@@ -95,6 +95,26 @@ projects:
     image: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Fprojects%2Ftina-cover.jpeg?alt=media&token=62bc7a7a-b594-464a-8b4b-3cb75752f437
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Ficons%2Ftine-icon.jpeg?alt=media&token=0224e90f-3303-41f8-ac20-d886d3567fc1
 
+  - title: C7N
+    context: Source-available
+    involvement: Criador
+    category: Engine de Workflows
+    subtitle: "Motor de automação de workflows auto-hospedado, escrito em C#/.NET 10, com editor visual. Executa fluxos em grafo de forma concorrente, com políticas de disparo por nó, templates tipados e acompanhamento em tempo real via SSE."
+    tags: [C#, .NET 10, ASP.NET Core, SSE, OpenAPI, xUnit]
+    # TODO: trocar pelas imagens do C7N (provisoriamente usa as do Blog)
+    image: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Fprojects%2Fblog-cover.jpg?alt=media&token=c4160bda-da40-4162-800e-cd5462432c19
+    icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Ficons%2Fblog-icon.png?alt=media&token=f1663703-adfa-40bd-be1c-9967b6b0703b
+
+  - title: LGTM Bot
+    context: Projeto pessoal
+    involvement: Criador
+    category: Agente de IA pessoal
+    subtitle: "Agente pessoal persistente e proativo: lembra de você, trabalha em segundo plano e pede aprovação antes de ações sensíveis. Experimento de desenvolvimento 100% com IA, a partir de especificações."
+    tags: [Python, FastAPI, LangGraph, PostgreSQL, Next.js, Tailwind]
+    # TODO: trocar pelas imagens do LGTM Bot (provisoriamente usa as do Blog)
+    image: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Fprojects%2Fblog-cover.jpg?alt=media&token=c4160bda-da40-4162-800e-cd5462432c19
+    icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Ficons%2Fblog-icon.png?alt=media&token=f1663703-adfa-40bd-be1c-9967b6b0703b
+
   - title: Jobs
     context: Open Source
     involvement: Criador
