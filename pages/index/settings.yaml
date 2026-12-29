@@ -12,7 +12,7 @@ OG:
   type: "website"
   keywords: "Francisco Ossian, Tecnologia, Desenvolvimento Web, Artigos, Posts"
 
-#--------------------------------------------------------------------------------       
+#--------------------------------------------------------------------------------
 #-------------------------------☝️ SEO  -----------------------------------------
 # -------------------------------------------------------------------------------
 #-------------------------------👇 Content --------------------------------------
@@ -36,7 +36,12 @@ what_i_do:
   link: https://api.whatsapp.com/send/?phone=558596190031&text&type=phone_number&app_absent=0
 
 projects:
+  # featured: true  -> destaque na home (até 3, na ordem desta lista)
+  # A ordem da lista também define os "Outros projetos" (os 5 primeiros não destacados).
+  # Opcionais: year, status, links {repo, demo}, highlights [..], gallery [..]
   - title: Chalk
+    slug: chalk
+    featured: true
     subtitle: >
       Desenvolvimento e lançamento de uma rede social para conectar pessoas, com foco em novos amigos, parceiros e grupos. O aplicativo possui um sistema de "match" customizado, proporcionando uma experiência única.
     tags: [React native, Expo, Firebase, I18N, Socket.io, Realm DB]
@@ -47,40 +52,62 @@ projects:
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/chalk-icon-gEQKlyu9TE.png?alt=media&token=25475572-f494-4886-94dd-bfb436586cb4
 
   - title: Site ISGH
+    slug: site-isgh
     context: Trabalho
     involvement: Em equipe
     category: Web site institucional
     subtitle: >
       Desenvolvido junto com a equipa da Advance, de qual fiz parte da equipe de desenvolvimento web.
-    tags: [React.js, Next.js, SCSS, SEO optimization, Accessibility & WCAG Guidelines]
+    tags:
+      [
+        React.js,
+        Next.js,
+        SCSS,
+        SEO optimization,
+        Accessibility & WCAG Guidelines,
+      ]
     image: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Fprojects%2Fisgh-cover.jpg?alt=media&token=c313dc8d-2a44-4199-9a78-e4cff14b14d2
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/unnamed.jpg?alt=media&token=cd395f22-84fd-4eff-8667-71321091868d
 
   - title: Celebra
+    slug: celebra
     context: Open Source
     involvement: Criador
     category: Gerenciador de eventos
     image: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Fprojects%2Fcelebra-cover.jpg?alt=media&token=ecbb3e92-381c-498b-b0ab-655fc54e81bd
     subtitle: Gerencie eventos e crie páginas lindas para eles. Celebra é um criador e gerenciador de eventos, turbinado com um editor visual drag-and-drop para criar um visua para a web page do seus evento. Desenvolvido em apenas 1 mês como prova de conceito, possui features de criação de evento, listagem de eventos, venda de eventos.
-    tags: [React.js, Next.js, Stripe, Tailwind, OpenCage Geocoding API, ant design, firebase, Motion UI, recharts]
+    tags:
+      [
+        React.js,
+        Next.js,
+        Stripe,
+        Tailwind,
+        OpenCage Geocoding API,
+        ant design,
+        firebase,
+        Motion UI,
+        recharts,
+      ]
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Ficons%2Fcelebra-icon.png?alt=media&token=0afd2461-0fa8-493f-8777-2417ebf730aa
 
   - title: Cveck
+    slug: cveck
     context: Open Source
     involvement: Criador
     category: Pipeline Agêntico & ATS Engine
     subtitle: Pipeline autônomo baseado em LangGraph que adapta perfis profissionais a qualquer vaga com pontuação ATS determinística e validação.
     tags:
-        - "LangGraph"
-        - "Python"
-        - "AI/LLM Engineering"
-        - "Prompt Engineering"
-        - "Context Engineering"
-        - "Autonomous Agents"
+      - "LangGraph"
+      - "Python"
+      - "AI/LLM Engineering"
+      - "Prompt Engineering"
+      - "Context Engineering"
+      - "Autonomous Agents"
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Ficons%2Fcveck-icon.jpeg?alt=media&token=274957b7-406e-44aa-9829-3e739683386b
     image: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Fprojects%2Fcveck-cover.jpeg?alt=media&token=1ab77425-b229-4ef8-a6f9-706a127d7cce
-  
+
   - title: TINA
+    slug: tina
     involvement: Criador
     context: Open Source
     category: Gerador Procedural de Sites
@@ -96,6 +123,8 @@ projects:
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Ficons%2Ftine-icon.jpeg?alt=media&token=0224e90f-3303-41f8-ac20-d886d3567fc1
 
   - title: C7N
+    slug: c7n
+    featured: true
     context: Source-available
     involvement: Criador
     category: Engine de Workflows
@@ -106,6 +135,8 @@ projects:
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Ficons%2Fblog-icon.png?alt=media&token=f1663703-adfa-40bd-be1c-9967b6b0703b
 
   - title: LGTM Bot
+    slug: lgtm-bot
+    featured: true
     context: Projeto pessoal
     involvement: Criador
     category: Agente de IA pessoal
@@ -116,6 +147,7 @@ projects:
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Ficons%2Fblog-icon.png?alt=media&token=f1663703-adfa-40bd-be1c-9967b6b0703b
 
   - title: Jobs
+    slug: jobs
     context: Open Source
     involvement: Criador
     category: Agregador de vagas
@@ -125,6 +157,7 @@ projects:
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/public%2Fassets%2Ficons%2Fjobs-icon.png?alt=media&token=f0870063-322c-46c5-818f-3cabfe69f3fa
 
   - title: CodeSlide
+    slug: codeslide
     context: Open Source
     involvement: Criador
     category: Criador de Slides
@@ -135,6 +168,7 @@ projects:
     icon: https://firebasestorage.googleapis.com/v0/b/foln-dev.appspot.com/o/1.png?alt=media&token=651daebc-e8cb-4075-8c05-96c93f8b491a
 
   - title: Blog
+    slug: blog
     context: Open Source
     involvement: Projeto pessoal
     category: Web site
